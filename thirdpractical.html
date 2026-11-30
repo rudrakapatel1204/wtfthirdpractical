@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure Bank - Banking Utilities</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f2f2f2;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: auto;
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+        }
+
+        h1 {
+            text-align: center;
+        }
+
+        .section {
+            border: 1px solid #ccc;
+            padding: 15px;
+            margin: 15px 0;
+            border-radius: 8px;
+        }
+
+        input, select, button {
+            padding: 8px;
+            margin: 5px;
+        }
+
+        button {
+            cursor: pointer;
+        }
+
+        #result {
+            background-color: #eef;
+            padding: 15px;
+            margin-top: 15px;
+            border-radius: 8px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Secure Bank Ltd.</h1>
+    <p>Online Banking Utilities</p>
+
+    <!-- Loan Eligibility -->
+    <div class="section">
+        <h2>1. Loan Eligibility Checker</h2>
+
+        <label>Age:</label>
+        <input type="number" id="age" placeholder="Enter age">
+
+        <br>
+
+        <label>Monthly Income:</label>
+        <input type="number" id="income" placeholder="Enter income">
+
+        <br>
+
+        <label>Credit Score:</label>
+        <input type="number" id="creditScore" placeholder="Enter credit score">
+
+        <br>
+
+        <button onclick="checkLoanEligibility()">
+            Check Eligibility
+        </button>
+    </div>
+
+    <!-- EMI Calculator -->
+    <div class="section">
+        <h2>2. EMI Calculator</h2>
+
+        <label>Loan Amount:</label>
+        <input type="number" id="loanAmount" placeholder="Enter amount">
+
+        <br>
+
+        <label>Annual Interest Rate (%):</label>
+        <input type="number" id="interestRate" placeholder="Enter rate">
+
+        <br>
+
+        <label>Loan Period (Years):</label>
+        <input type="number" id="loanYears" placeholder="Enter years">
+
+        <br>
+
+        <button onclick="calculateEMI()">
+            Calculate EMI
+        </button>
+    </div>
+
+    <!-- Interest Calculator -->
+    <div class="section">
+        <h2>3. Simple Interest Calculator</h2>
+
+        <label>Principal:</label>
+        <input type="number" id="principal" placeholder="Enter principal">
+
+        <br>
+
+        <label>Rate (%):</label>
+        <input type="number" id="rate" placeholder="Enter rate">
+
+        <br>
+
+        <label>Time (Years):</label>
+        <input type="number" id="time" placeholder="Enter time">
+
+        <br>
+
+        <button onclick="calculateInterest()">
+            Calculate Interest
+        </button>
+    </div>
+
+    <!-- Account Summary -->
+    <div class="section">
+        <h2>4. Account Summary</h2>
+
+        <label>Account Balance:</label>
+        <input type="number" id="balance" placeholder="Enter balance">
+
+        <br>
+
+        <button onclick="generateSummary()">
+            Generate Summary
+        </button>
+    </div>
+
+    <!-- Banking Service -->
+    <div class="section">
+        <h2>5. Banking Service</h2>
+
+        <label>Select Service:</label>
+
+        <select id="service">
+            <option value="1">Check Balance</option>
+            <option value="2">Deposit</option>
+            <option value="3">Withdraw</option>
+            <option value="4">Loan</option>
+        </select>
+
+        <br>
+
+        <button onclick="selectService()">
+            Select
+        </button>
+    </div>
+
+    <!-- Result -->
+    <div id="result">
+        Result will appear here.
+    </div>
+
+</div>
+
+<!-- External JavaScript File -->
+<script src="script.js"></script>
+
+</body>
+</html>
